@@ -2,8 +2,7 @@
 
 > **Note:** an old personal project, no longer actively maintained. Review scripts before running them.
 
-[![Hits-of-Code](https://hitsofcode.com/github/cuongndc9/night-owl-pantheon)](https://hitsofcode.com/view/github/cuongndc9/night-owl-pantheon)
-[![GitHub](https://img.shields.io/github/license/cuongndc9/night-owl-pantheon.svg)](https://github.com/cuongtk8/night-owl-pantheon/blob/master/LICENSE)
+[![GitHub](https://img.shields.io/github/license/cuongtk8/night-owl-pantheon.svg)](https://github.com/cuongtk8/night-owl-pantheon/blob/master/LICENSE)
 
 > 🌌🦉Night Owl theme for Pantheon terminal.
 
